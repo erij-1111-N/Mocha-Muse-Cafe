@@ -73,4 +73,4 @@ Mocha-Muse-Website/
 
 ## 📝 Note
 
-This project was created for educational purposes. The café name, address, phone number and email shown on the website are sample details.
+This project was created for educational purposes. The café name, address, phone number and email shown on the website are sample details..
